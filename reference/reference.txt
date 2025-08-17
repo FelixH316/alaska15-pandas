@@ -1,0 +1,8 @@
+Proyecto de Trello
+    https://trello.com/b/gTQPZLdu/pandasconociendolabiblioteca
+
+Repositorio original
+    https://github.com/alura-es-cursos/2061-pandas-conociendo-la-biblioteca
+
+Gist data from GitHub
+    https://gist.githubusercontent.com/ahcamachod/a572cfcc2527046db93101f88011b26e/raw/ffb13f45a79d31223e645611a119397dd127ee3c/alquiler.csv
